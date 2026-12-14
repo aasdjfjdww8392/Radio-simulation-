@@ -1,4 +1,4 @@
-# Radio Simulation
+# Radio Simulation(라디오 시뮬레이션)
 
 **Radio Simulation** is a comprehensive amateur radio (HAM) and RF physics simulation mod for Minecraft. Built upon real-world radio propagation principles, this mod introduces authentic wireless communication including **SSTV (Slow-Scan Television)** image transmission, **CW (Morse Code)**, **Voice Radio**, and dynamic environmental signal modeling.
 
